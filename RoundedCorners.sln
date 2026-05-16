@@ -1,0 +1,16 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "RoundedCorners", "RoundedCorners\RoundedCorners.csproj", "{EB71BADB-100B-42FC-84EF-B5CE7C45317C}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{EB71BADB-100B-42FC-84EF-B5CE7C45317C}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{EB71BADB-100B-42FC-84EF-B5CE7C45317C}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{EB71BADB-100B-42FC-84EF-B5CE7C45317C}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{EB71BADB-100B-42FC-84EF-B5CE7C45317C}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal
